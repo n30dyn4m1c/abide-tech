@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abide Tech — Innovate + Presence | ICT Services, Port Moresby, Papua New Guinea</title>
+  <meta name="description" content="Abide Tech empowers Papua New Guinea through technology — web design & development, custom software, AI application development, and IT consulting & training. Based in Port Moresby, serving all of PNG.">
+  <meta property="og:title" content="Abide Tech — Innovate + Presence">
+  <meta property="og:description" content="Empowering Papua New Guinea through technology. Web, software, AI, and IT training — built for PNG.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Brand mark sprite (inlined for universal <use> support) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#e8fbff"/>
+        <stop offset=".45" stop-color="#7fd8ff"/>
+        <stop offset="1" stop-color="#2e7fff"/>
+      </linearGradient>
+      <linearGradient id="lgB" x1="1" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#9fe6ff"/>
+        <stop offset="1" stop-color="#3b8cff"/>
+      </linearGradient>
+      <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+        <feGaussianBlur stdDeviation="2.2" result="b"/>
+        <feMerge>
+          <feMergeNode in="b"/>
+          <feMergeNode in="SourceGraphic"/>
+        </feMerge>
+      </filter>
+      <symbol id="mark" viewBox="0 0 100 100">
+        <g filter="url(#glow)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+          <path stroke="url(#lgA)" stroke-width="2.6" d="M50 5 L89 27.5 L89 72.5 L50 95 L11 72.5 L11 27.5 Z"/>
+          <g stroke="url(#lgB)" stroke-width="1.4" opacity=".85">
+            <path d="M50 5 L24.5 40.5 M50 5 L75.5 40.5"/>
+            <path d="M89 27.5 L75.5 40.5 M89 72.5 L75.5 69.5"/>
+            <path d="M11 27.5 L24.5 40.5 M11 72.5 L24.5 69.5"/>
+            <path d="M50 95 L24.5 69.5 M50 95 L75.5 69.5"/>
+            <path d="M89 27.5 L50 25 M11 27.5 L50 25"/>
+            <path d="M89 72.5 L50 85 M11 72.5 L50 85"/>
+          </g>
+          <path stroke="url(#lgA)" stroke-width="2.2" d="M50 25 L75.5 40.5 L50 55 L24.5 40.5 Z"/>
+          <path stroke="url(#lgA)" stroke-width="2.2" d="M75.5 40.5 L75.5 69.5 L50 85 L24.5 69.5 L24.5 40.5 M50 55 L50 85"/>
+          <g stroke="url(#lgB)" stroke-width="1.5" opacity=".95">
+            <path d="M30 48 L44 56 L44 70 L30 62 Z"/>
+            <path d="M34 52.5 L40 56 L40 64 L34 60.5"/>
+          </g>
+          <g stroke="url(#lgB)" stroke-width="1.5" opacity=".95">
+            <path d="M70 48 L56 56 L56 70 L70 62 Z"/>
+            <path d="M66 52.5 L60 56 L60 64 L66 60.5"/>
+          </g>
+          <g stroke="url(#lgB)" stroke-width="1.5" opacity=".95">
+            <path d="M50 30 L62 37 L50 44 L38 37 Z"/>
+            <path d="M50 34 L56 37.5 L50 41 L44 37.5"/>
+          </g>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ======= NAV ======= -->
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top" aria-label="Abide Tech — home">
+      <svg class="nav__mark" viewBox="0 0 100 100" aria-hidden="true">
+        <use href="#mark"></use>
+      </svg>
+      <span class="nav__name">ABIDE<b>TECH</b></span>
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#clients">Who We Serve</a>
+      <a href="#contact" class="nav__cta">Start a Project</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+
+    <!-- ======= HERO ======= -->
+    <section class="hero">
+      <canvas id="field" class="hero__field" aria-hidden="true"></canvas>
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="hero__eyebrow reveal"><span class="tick"></span>Port Moresby · Papua New Guinea</p>
+          <h1 class="hero__title">
+            <span class="reveal">Empowering</span>
+            <span class="reveal d1"><em>Papua New Guinea</em></span>
+            <span class="reveal d2">through technology.</span>
+          </h1>
+          <p class="hero__sub reveal d3">Helping you move into the future, to the forefront of innovation — practical, affordable, future-ready digital solutions built for PNG realities.</p>
+          <div class="hero__actions reveal d4">
+            <a class="btn btn--primary" href="#contact">Start a Project<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="btn btn--ghost" href="#services">Explore Services</a>
+          </div>
+          <p class="hero__tagline reveal d5">INNOVATE&nbsp;&nbsp;+&nbsp;&nbsp;PRESENCE</p>
+        </div>
+        <div class="hero__visual reveal d2" aria-hidden="true">
+          <canvas id="tesseract" width="560" height="560"></canvas>
+          <div class="hero__halo"></div>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#stats" aria-label="Scroll down">
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ======= STATS ======= -->
+    <section class="stats" id="stats">
+      <div class="stats__grid">
+        <div class="stat reveal"><span class="stat__num" data-count="4">0</span><span class="stat__label">Core Services</span></div>
+        <div class="stat reveal d1"><span class="stat__num">PNG</span><span class="stat__label">Based in Port Moresby</span></div>
+        <div class="stat reveal d2"><span class="stat__num">SME</span><span class="stat__label">&amp; Education Focus</span></div>
+        <div class="stat reveal d3"><span class="stat__num" data-count="2026">0</span><span class="stat__label">Year Founded</span></div>
+      </div>
+    </section>
+
+    <!-- ======= ABOUT ======= -->
+    <section class="about section" id="about">
+      <div class="section__head reveal">
+        <span class="section__kicker">01 — About</span>
+        <h2 class="section__title">Technology that works <em>here</em>,<br>not just elsewhere.</h2>
+      </div>
+      <div class="about__cols">
+        <p class="about__lead reveal">Abide Tech is an emerging technology services company headquartered in Port Moresby, Papua New Guinea — dedicated to empowering local organisations, from small enterprises to universities, to harness the full power of modern and emerging technologies.</p>
+        <div class="about__body reveal d1">
+          <p>We bridge the technology gap in Papua New Guinea by delivering practical, affordable, and future-ready digital solutions. Every engagement is designed around the unique challenges, infrastructure realities, and growth ambitions of each client.</p>
+          <p>We build long-term partnerships rooted in trust, quality, and innovation — combining international-standard technical expertise with genuine local knowledge.</p>
+          <a class="link-arrow" href="#contact">Work with us<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Web Development</span><i>◆</i><span>Custom Software</span><i>◆</i><span>AI Applications</span><i>◆</i><span>IT Consulting</span><i>◆</i><span>Training</span><i>◆</i>
+          <span>Web Development</span><i>◆</i><span>Custom Software</span><i>◆</i><span>AI Applications</span><i>◆</i><span>IT Consulting</span><i>◆</i><span>Training</span><i>◆</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= SERVICES ======= -->
+    <section class="services section" id="services">
+      <div class="section__head reveal">
+        <span class="section__kicker">02 — Services</span>
+        <h2 class="section__title">End-to-end capability,<br>all under one roof.</h2>
+      </div>
+      <div class="services__grid">
+        <article class="card reveal">
+          <span class="card__num">01</span>
+          <span class="card__glyph">&lt;&nbsp;/&nbsp;&gt;</span>
+          <h3>Web Design &amp; Development</h3>
+          <p>Professional, responsive websites and web applications for businesses, schools, and organisations seeking a strong and credible online presence.</p>
+          <span class="card__line" aria-hidden="true"></span>
+        </article>
+        <article class="card reveal d1">
+          <span class="card__num">02</span>
+          <span class="card__glyph">{&nbsp;&nbsp;}</span>
+          <h3>Software Development</h3>
+          <p>Custom-built software tailored to your operations — management systems, automation tools, and bespoke desktop or web applications.</p>
+          <span class="card__line" aria-hidden="true"></span>
+        </article>
+        <article class="card reveal d2">
+          <span class="card__num">03</span>
+          <span class="card__glyph">[&nbsp;AI&nbsp;]</span>
+          <h3>AI Application Development</h3>
+          <p>Artificial intelligence woven into business workflows — smart automation, data analytics dashboards, and AI-powered tools suited to the PNG and Pacific market.</p>
+          <span class="card__line" aria-hidden="true"></span>
+        </article>
+        <article class="card reveal d3">
+          <span class="card__num">04</span>
+          <span class="card__glyph">[&nbsp;@&nbsp;]</span>
+          <h3>IT Consulting &amp; Training</h3>
+          <p>Strategic ICT advisory and hands-on training programmes that equip staff, students, and organisations to confidently adopt technology.</p>
+          <span class="card__line" aria-hidden="true"></span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======= WHY ======= -->
+    <section class="why section" id="why">
+      <div class="section__head reveal">
+        <span class="section__kicker">03 — Why Abide Tech</span>
+        <h2 class="section__title">International standard.<br><em>Genuinely local.</em></h2>
+      </div>
+      <div class="why__grid">
+        <div class="why__item reveal">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.1-7-11a7 7 0 1 1 14 0c0 5.9-7 11-7 11z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          <h3>Locally grounded</h3>
+          <p>Based at the University of Papua New Guinea, with strong ties to the academic and business community.</p>
+        </div>
+        <div class="why__item reveal d1">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l8-4 8 4-8 4-8-4zM4 12l8 4 8-4M4 17l8 4 8-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          <h3>End-to-end capability</h3>
+          <p>From web and software development through to AI integration and training — one team, one roof.</p>
+        </div>
+        <div class="why__item reveal d2">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          <h3>Future-focused</h3>
+          <p>We proactively incorporate emerging technologies so our clients stay ahead of the curve.</p>
+        </div>
+        <div class="why__item reveal d3">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v10M9.5 9.5c0-1 1-1.8 2.5-1.8s2.5.8 2.5 1.8-1 1.6-2.5 2-2.5 1-2.5 2 1 1.8 2.5 1.8 2.5-.8 2.5-1.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <h3>Affordable by design</h3>
+          <p>Pricing structures built for SMEs and institutions operating within PNG's economic environment.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= CLIENTS ======= -->
+    <section class="clients section" id="clients">
+      <div class="section__head reveal">
+        <span class="section__kicker">04 — Who We Serve</span>
+        <h2 class="section__title">Built for the people<br>building PNG.</h2>
+      </div>
+      <div class="clients__rows">
+        <article class="client reveal">
+          <span class="client__index">/ 01</span>
+          <h3>SMEs &amp; Local Business</h3>
+          <p>Websites, custom software, and digital tools that sharpen efficiency and market competitiveness.</p>
+        </article>
+        <article class="client reveal d1">
+          <span class="client__index">/ 02</span>
+          <h3>Schools &amp; Universities</h3>
+          <p>Technology platforms, AI-enhanced learning tools, staff training, and ICT strategic support.</p>
+        </article>
+        <article class="client reveal d2">
+          <span class="client__index">/ 03</span>
+          <h3>NGOs &amp; Community Groups</h3>
+          <p>Affordable, practical technology solutions for organisations serving communities across PNG.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======= CONTACT ======= -->
+    <section class="contact section" id="contact">
+      <div class="contact__panel reveal">
+        <div class="contact__copy">
+          <span class="section__kicker">05 — Contact</span>
+          <h2 class="contact__title">Let's build what's <em>next</em>.</h2>
+          <p>Tell us about your project — a website, a system, an AI tool, or training for your team. We'll come back to you with a practical plan.</p>
+        </div>
+        <div class="contact__details">
+          <a class="contact__row" href="mailto:n30dyn4m1c@gmail.com">
+            <span class="contact__label">Email</span>
+            <span class="contact__value">n30dyn4m1c@gmail.com</span>
+          </a>
+          <a class="contact__row" href="tel:+67581619221">
+            <span class="contact__label">Phone</span>
+            <span class="contact__value">+675 8161 9221</span>
+          </a>
+          <div class="contact__row">
+            <span class="contact__label">Location</span>
+            <span class="contact__value">Elton Lodge, University of Papua New Guinea,<br>Port Moresby, NCD — serving all of PNG</span>
+          </div>
+          <a class="btn btn--primary contact__btn" href="mailto:n30dyn4m1c@gmail.com?subject=Project%20enquiry%20—%20Abide%20Tech">Send an Enquiry<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <svg class="footer__mark" viewBox="0 0 100 100" aria-hidden="true">
+          <use href="#mark"></use>
+        </svg>
+        <div>
+          <span class="footer__name">ABIDE<b>TECH</b></span>
+          <span class="footer__tag">Innovate + Presence</span>
+        </div>
+      </div>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year">2026</span> Abide Tech · Sole Trader · Port Moresby, Papua New Guinea</p>
+      <p class="footer__reg">IPA Reg. 6-145303524 · IRC TIN 500807908</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
