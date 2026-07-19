@@ -31,4 +31,4 @@ For GitHub Pages: Settings → Pages → deploy from the default branch, root fo
 
 ## Contact
 
-Abide Tech · n30dyn4m1c@gmail.com · +675 8161 9221 · Port Moresby, NCD, PNG
+Abide Tech · abidetechpng@gmail.com · +675 8161 9221 · Port Moresby, NCD, PNG
