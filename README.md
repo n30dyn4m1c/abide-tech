@@ -1,20 +1,18 @@
-# Abide Tech — Business Website
+# Abide Tech website
 
-**Innovate + Presence** · Practical software and agentic AI systems — built for Papua New Guinea.
-
-Official website for Abide Tech (https://abidetech.dev/), a software and AI
-engineering business in Port Moresby, Papua New Guinea — agentic AI and workflow
-automation, custom software and institutional systems, systems integration, and
-applied AI advisory and training.
+Website for Abide Tech (https://abidetech.dev/), a software and systems
+engineering practice in Port Moresby, Papua New Guinea. Abide Tech builds AI
+workflows, custom software, and systems integrations, and runs AI advisory and
+training for PNG organisations.
 
 ## Stack
 
-Pure static site — no build step, no dependencies.
+Static site. No build step and no dependencies.
 
-- `index.html` — single-page site (hero, stats, about, services, work, why us, who we serve, contact)
-- `css/style.css` — dark neon-wireframe design system
-- `js/main.js` — canvas visuals (rotating 4D hypercube, drifting data field), scroll reveals, nav, project brief composer
-- `assets/logo.svg` — vector brand mark (glowing hexagon-cube)
+- `index.html`: single-page site (hero, stats, about, services, work, why us, who we serve, contact)
+- `css/style.css`: dark neon-wireframe design system
+- `js/main.js`: canvas visuals (rotating 4D hypercube, drifting data field), scroll reveals, nav, project brief composer
+- `assets/logo.svg`: vector brand mark (glowing hexagon-cube)
 
 ## Run locally
 

@@ -53,7 +53,7 @@
           io.unobserve(entry.target);
         }
       }
-    }, { threshold: 0.15, rootMargin: "0px 0px -40px 0px" });
+    }, { threshold: 0, rootMargin: "0px 0px -8% 0px" }); // reveal as soon as any part enters view
     revealEls.forEach((el) => io.observe(el));
   } else {
     revealEls.forEach((el) => el.classList.add("in"));
@@ -63,7 +63,7 @@
   const brief = document.getElementById("brief");
   const emailLink = document.getElementById("contactEmail");
   if (brief && emailLink) {
-    // Address comes from the contact link in index.html (single source of truth).
+    // Address comes from the #contactEmail link in index.html (the only place it is set).
     const EMAIL = emailLink.getAttribute("href").replace(/^mailto:/, "");
     const status = document.getElementById("briefStatus");
     const copyBtn = document.getElementById("briefCopy");
@@ -123,7 +123,7 @@
         try { await navigator.clipboard.writeText(text); ok = true; } catch (_) { ok = false; }
       }
       if (!ok) ok = fallbackCopy(text);
-      setStatus(ok ? "Copied" : "Copy failed — please select and copy manually");
+      setStatus(ok ? "Copied" : "Copy failed. Select the text and copy it yourself.");
     });
   }
 
