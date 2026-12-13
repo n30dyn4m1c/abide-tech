@@ -153,7 +153,7 @@ body.has-pointer .cursor-glow { opacity: 1; }
 
 .hero__sub { max-width: 36rem; color: var(--ink-dim); font-size: 1.08rem; margin-bottom: 2.2rem; }
 
-.hero__actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2.6rem; }
+.hero__actions { display: flex; gap: 1rem; flex-wrap: wrap; }
 
 .btn {
   display: inline-flex; align-items: center; gap: 0.6rem;
@@ -173,11 +173,6 @@ body.has-pointer .cursor-glow { opacity: 1; }
 
 .btn--ghost { color: var(--ink); border: 1px solid var(--line-strong); }
 .btn--ghost:hover { border-color: var(--cyan); box-shadow: 0 0 24px rgba(77, 201, 255, 0.18); }
-
-.hero__tagline {
-  font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.42em;
-  color: var(--ink-faint);
-}
 
 .hero__visual { position: relative; display: flex; justify-content: center; }
 #tesseract { width: min(100%, 560px); height: auto; }
@@ -217,7 +212,8 @@ body.has-pointer .cursor-glow { opacity: 1; }
 }
 .stat__num {
   display: block; font-family: var(--font-display); font-weight: 700;
-  font-size: clamp(1.2rem, 2.4vw, 1.85rem); letter-spacing: 0.01em; line-height: 1.2;
+  font-size: clamp(1.1rem, 2.4vw, 1.85rem); letter-spacing: 0.01em; line-height: 1.2;
+  white-space: nowrap;
   background: linear-gradient(120deg, #d9f5ff, var(--cyan) 55%, var(--blue));
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
@@ -239,6 +235,7 @@ body.has-pointer .cursor-glow { opacity: 1; }
   font-family: var(--font-display); font-weight: 700;
   font-size: clamp(1.9rem, 4.4vw, 3.3rem); line-height: 1.1; letter-spacing: -0.015em;
 }
+.section__intro { margin-top: 1.1rem; max-width: 40rem; color: var(--ink-dim); font-size: 1.05rem; }
 .section__title em {
   font-style: normal;
   background: linear-gradient(92deg, #bdf0ff, var(--cyan) 50%, var(--blue));
@@ -360,17 +357,7 @@ body.has-pointer .cursor-glow { opacity: 1; }
     linear-gradient(160deg, rgba(13, 33, 58, 0.7), rgba(5, 14, 27, 0.85));
   box-shadow: 0 30px 80px rgba(2, 8, 18, 0.6);
 }
-.contact__title {
-  font-family: var(--font-display); font-weight: 700;
-  font-size: clamp(1.9rem, 4vw, 3rem); line-height: 1.1; margin-bottom: 1rem;
-}
-.contact__title em {
-  font-style: normal;
-  background: linear-gradient(92deg, #bdf0ff, var(--cyan) 50%, var(--blue));
-  -webkit-background-clip: text; background-clip: text; color: transparent;
-}
-.contact__copy p { color: var(--ink-dim); max-width: 28rem; }
-.contact__wa { margin: 1.4rem 0 1.8rem; }
+.contact__wa { margin-bottom: 1.8rem; }
 
 .contact__details { display: flex; flex-direction: column; gap: 1.1rem; }
 .contact__row {
@@ -403,6 +390,7 @@ a.contact__row:hover .contact__value { color: var(--cyan); }
   font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2rem);
   font-weight: 700; margin-bottom: 1rem;
 }
+.work__role { color: var(--ink); margin-bottom: 1rem; }
 .work__creds { list-style: none; margin-bottom: 1.4rem; }
 .work__creds li {
   position: relative; padding-left: 1.1rem; margin-bottom: 0.55rem;
@@ -430,26 +418,17 @@ a.contact__row:hover .contact__value { color: var(--cyan); }
 
 /* ============ ENGAGE STRIP ============ */
 .engage {
-  list-style: none; display: grid; grid-template-columns: repeat(3, 1fr);
-  gap: 1rem; margin-bottom: 2rem; counter-reset: none;
+  list-style: none; display: flex; flex-wrap: wrap; align-items: center;
+  gap: 0.6rem 1.6rem; margin-bottom: 2rem; color: var(--ink);
 }
-.engage__step {
-  display: flex; gap: 0.9rem; align-items: flex-start;
-  padding: 1.2rem 1.3rem; border: 1px solid var(--line); border-radius: var(--radius);
-  position: relative;
-}
-.engage__step + .engage__step::before {
-  content: "→"; position: absolute; left: -0.85rem; top: 50%;
-  transform: translateY(-50%); color: var(--cyan); font-size: 0.9rem;
-}
+.engage li { display: flex; align-items: center; gap: 0.6rem; font-size: 0.97rem; }
+.engage li + li::before { content: "→"; color: var(--cyan); margin-right: 1rem; }
 .engage__num {
-  flex: none; width: 1.9rem; height: 1.9rem; border-radius: 50%;
+  flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%;
   display: grid; place-items: center;
-  font-family: var(--font-mono); font-size: 0.85rem; color: var(--cyan);
+  font-family: var(--font-mono); font-size: 0.8rem; color: var(--cyan);
   border: 1px solid var(--line-strong);
 }
-.engage__step h3 { font-family: var(--font-display); font-size: 1.05rem; font-weight: 600; }
-.engage__step p { color: var(--ink-dim); font-size: 0.9rem; }
 
 /* ============ BRIEF COMPOSER ============ */
 .brief { display: flex; flex-direction: column; gap: 1rem; }
@@ -519,10 +498,10 @@ a.contact__row:hover .contact__value { color: var(--cyan); }
 
 /* ============ REVEAL ANIMATIONS ============ */
 /* Content is only hidden when JS is running (html.js), so no-JS browsers see everything. */
-.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
-.js .reveal.d1 { transition-delay: 0.05s; }
-.js .reveal.d2 { transition-delay: 0.1s; }
-.js .reveal.d3 { transition-delay: 0.15s; }
+.js .reveal { opacity: 0; transform: translateY(12px); transition: opacity 0.4s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
+.js .reveal.d1 { transition-delay: 0.04s; }
+.js .reveal.d2 { transition-delay: 0.08s; }
+.js .reveal.d3 { transition-delay: 0.12s; }
 .js .reveal.in { opacity: 1; transform: none; }
 
 @media (prefers-reduced-motion: reduce) {
@@ -566,8 +545,8 @@ a.contact__row:hover .contact__value { color: var(--cyan); }
   .about__cols { grid-template-columns: 1fr; }
   .why__grid { grid-template-columns: 1fr; }
   .client { grid-template-columns: 1fr; gap: 0.5rem; }
-  .engage { grid-template-columns: 1fr; gap: 0.7rem; }
-  .engage__step + .engage__step::before { content: "↓"; left: 1.85rem; top: -0.85rem; transform: none; }
+  .engage { flex-direction: column; align-items: flex-start; gap: 0.7rem; }
+  .engage li + li::before { display: none; }
   .brief__pair { grid-template-columns: 1fr; }
 }
 
