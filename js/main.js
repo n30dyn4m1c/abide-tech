@@ -19,10 +19,17 @@
     const open = nav.classList.toggle("open");
     burger.setAttribute("aria-expanded", String(open));
   });
+  const closeMenu = () => {
+    nav.classList.remove("open");
+    burger.setAttribute("aria-expanded", "false");
+  };
   navLinks.addEventListener("click", (e) => {
-    if (e.target.tagName === "A") {
-      nav.classList.remove("open");
-      burger.setAttribute("aria-expanded", "false");
+    if (e.target.tagName === "A") closeMenu();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && nav.classList.contains("open")) {
+      closeMenu();
+      burger.focus();
     }
   });
 
@@ -52,32 +59,72 @@
     revealEls.forEach((el) => el.classList.add("in"));
   }
 
-  /* ---------- animated counters ---------- */
-  const counters = document.querySelectorAll("[data-count]");
-  const runCounter = (el) => {
-    const target = parseInt(el.dataset.count, 10);
-    const dur = 1400;
-    const t0 = performance.now();
-    const step = (t) => {
-      const p = Math.min((t - t0) / dur, 1);
-      const eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(target * eased);
-      if (p < 1) requestAnimationFrame(step);
+  /* ---------- project brief composer (no backend) ---------- */
+  const brief = document.getElementById("brief");
+  const emailLink = document.getElementById("contactEmail");
+  if (brief && emailLink) {
+    // Address comes from the contact link in index.html (single source of truth).
+    const EMAIL = emailLink.getAttribute("href").replace(/^mailto:/, "");
+    const status = document.getElementById("briefStatus");
+    const copyBtn = document.getElementById("briefCopy");
+    const field = (id) => document.getElementById(id).value.trim();
+    let statusTimer;
+
+    const setStatus = (msg) => {
+      status.textContent = msg;
+      clearTimeout(statusTimer);
+      statusTimer = setTimeout(() => (status.textContent = ""), 2500);
     };
-    requestAnimationFrame(step);
-  };
-  if ("IntersectionObserver" in window && !prefersReduced) {
-    const cio = new IntersectionObserver((entries) => {
-      for (const entry of entries) {
-        if (entry.isIntersecting) {
-          runCounter(entry.target);
-          cio.unobserve(entry.target);
-        }
+
+    const compose = () => {
+      const topic = field("briefTopic");
+      const name = field("briefName");
+      const org = field("briefOrg");
+      const note = field("briefNote");
+      const subject = "Project enquiry: " + topic + (org ? " (" + org + ")" : "");
+      const body = [
+        "Topic: " + topic,
+        "Name: " + (name || "-"),
+        "Organisation: " + (org || "-"),
+        "",
+        "Project note:",
+        note || "-",
+      ].join("\n");
+      return { subject, body };
+    };
+
+    brief.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const { subject, body } = compose();
+      window.location.href = "mailto:" + EMAIL +
+        "?subject=" + encodeURIComponent(subject) +
+        "&body=" + encodeURIComponent(body);
+    });
+
+    const fallbackCopy = (text) => {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand("copy"); } catch (_) { ok = false; }
+      ta.remove();
+      return ok;
+    };
+
+    copyBtn.addEventListener("click", async () => {
+      const { subject, body } = compose();
+      const text = "To: " + EMAIL + "\nSubject: " + subject + "\n\n" + body;
+      let ok = false;
+      if (navigator.clipboard && window.isSecureContext) {
+        try { await navigator.clipboard.writeText(text); ok = true; } catch (_) { ok = false; }
       }
-    }, { threshold: 0.6 });
-    counters.forEach((el) => cio.observe(el));
-  } else {
-    counters.forEach((el) => (el.textContent = el.dataset.count));
+      if (!ok) ok = fallbackCopy(text);
+      setStatus(ok ? "Copied" : "Copy failed — please select and copy manually");
+    });
   }
 
   /* ---------- footer year ---------- */

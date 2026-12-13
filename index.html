@@ -3,16 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Abide Tech — Innovate + Presence | ICT Services, Port Moresby, Papua New Guinea</title>
-  <meta name="description" content="Abide Tech empowers Papua New Guinea through technology — web design & development, custom software, AI application development, and IT consulting & training. Based in Port Moresby, serving all of PNG.">
-  <meta property="og:title" content="Abide Tech — Innovate + Presence">
-  <meta property="og:description" content="Empowering Papua New Guinea through technology. Web, software, AI, and IT training — built for PNG.">
+  <title>Abide Tech — Practical Software &amp; Agentic AI Systems | Port Moresby, PNG</title>
+  <meta name="description" content="Abide Tech builds custom software, institutional systems, integrations, and bounded agentic AI workflows for businesses, universities, NGOs, and public-sector teams in Port Moresby and across Papua New Guinea.">
+  <link rel="canonical" href="https://abidetech.dev/">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://abidetech.dev/">
+  <meta property="og:site_name" content="Abide Tech">
+  <meta property="og:title" content="Abide Tech — Practical software and agentic AI systems for PNG">
+  <meta property="og:description" content="Institutional systems, legacy integrations, and bounded AI workflows from Port Moresby — built for PNG connectivity, budgets, and governance.">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#040d1a">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <!-- Scroll reveals only hide content once JS is confirmed running. -->
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
 
@@ -79,36 +86,33 @@
     <nav class="nav__links" id="navLinks" aria-label="Primary">
       <a href="#about">About</a>
       <a href="#services">Services</a>
+      <a href="#work">Work</a>
       <a href="#why">Why Us</a>
       <a href="#clients">Who We Serve</a>
       <a href="#contact" class="nav__cta">Start a Project</a>
     </nav>
-    <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+    <button class="nav__burger" id="burger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
       <span></span><span></span><span></span>
     </button>
   </header>
 
   <main id="top">
 
-    <!-- ======= HERO ======= -->
+    <!-- ======= HERO (no reveal: visible on first paint) ======= -->
     <section class="hero">
       <canvas id="field" class="hero__field" aria-hidden="true"></canvas>
       <div class="hero__inner">
         <div class="hero__copy">
-          <p class="hero__eyebrow reveal"><span class="tick"></span>Port Moresby · Papua New Guinea</p>
-          <h1 class="hero__title">
-            <span class="reveal">Empowering</span>
-            <span class="reveal d1"><em>Papua New Guinea</em></span>
-            <span class="reveal d2">through technology.</span>
-          </h1>
-          <p class="hero__sub reveal d3">Helping you move into the future, to the forefront of innovation — practical, affordable, future-ready digital solutions built for PNG realities.</p>
-          <div class="hero__actions reveal d4">
-            <a class="btn btn--primary" href="#contact">Start a Project<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <p class="hero__eyebrow"><span class="tick"></span>Port Moresby · Papua New Guinea</p>
+          <h1 class="hero__title">Practical software and <em>agentic AI systems</em> — built for Papua New Guinea.</h1>
+          <p class="hero__sub">Custom institutional systems, legacy integrations, and bounded AI workflows for PNG businesses, universities, NGOs, and public-sector teams — engineered for local connectivity, budgets, and governance.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contact">Start a Project<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <a class="btn btn--ghost" href="#services">Explore Services</a>
           </div>
-          <p class="hero__tagline reveal d5">INNOVATE&nbsp;&nbsp;+&nbsp;&nbsp;PRESENCE</p>
+          <p class="hero__tagline">INNOVATE&nbsp;&nbsp;+&nbsp;&nbsp;PRESENCE</p>
         </div>
-        <div class="hero__visual reveal d2" aria-hidden="true">
+        <div class="hero__visual" aria-hidden="true">
           <canvas id="tesseract" width="560" height="560"></canvas>
           <div class="hero__halo"></div>
         </div>
@@ -118,13 +122,13 @@
       </a>
     </section>
 
-    <!-- ======= STATS ======= -->
-    <section class="stats" id="stats">
+    <!-- ======= STATS (static values, no reveal) ======= -->
+    <section class="stats" id="stats" aria-label="Key facts">
       <div class="stats__grid">
-        <div class="stat reveal"><span class="stat__num" data-count="4">0</span><span class="stat__label">Core Services</span></div>
-        <div class="stat reveal d1"><span class="stat__num">PNG</span><span class="stat__label">Based in Port Moresby</span></div>
-        <div class="stat reveal d2"><span class="stat__num">SME</span><span class="stat__label">&amp; Education Focus</span></div>
-        <div class="stat reveal d3"><span class="stat__num" data-count="2026">0</span><span class="stat__label">Year Founded</span></div>
+        <div class="stat"><span class="stat__num">IPA &amp; IRC</span><span class="stat__label">Registered PNG Entity</span></div>
+        <div class="stat"><span class="stat__num">Port Moresby</span><span class="stat__label">UPNG-Anchored Leadership</span></div>
+        <div class="stat"><span class="stat__num">Offline-Ready</span><span class="stat__label">WhatsApp &amp; Low-Bandwidth Design</span></div>
+        <div class="stat"><span class="stat__num">AI-Augmented</span><span class="stat__label">Faster Enterprise Delivery</span></div>
       </div>
     </section>
 
@@ -135,17 +139,17 @@
         <h2 class="section__title">Technology that works <em>here</em>,<br>not just elsewhere.</h2>
       </div>
       <div class="about__cols">
-        <p class="about__lead reveal">Abide Tech is an emerging technology services company headquartered in Port Moresby, Papua New Guinea — dedicated to empowering local organisations, from small enterprises to universities, to harness the full power of modern and emerging technologies.</p>
+        <p class="about__lead reveal">Abide Tech is a software and AI engineering company in Port Moresby. We build systems for PNG organisations — from small businesses to universities — that keep working on local networks, local budgets, and local rules.</p>
         <div class="about__body reveal d1">
-          <p>We bridge the technology gap in Papua New Guinea by delivering practical, affordable, and future-ready digital solutions. Every engagement is designed around the unique challenges, infrastructure realities, and growth ambitions of each client.</p>
-          <p>We build long-term partnerships rooted in trust, quality, and innovation — combining international-standard technical expertise with genuine local knowledge.</p>
-          <a class="link-arrow" href="#contact">Work with us<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <p>Most of our work is operational: student records, internal portals, payment and reporting workflows, and AI agents that take repetitive document work off staff. Each system is scoped to the client's connectivity, power, and staffing.</p>
+          <p>You deal with the engineer who builds your system, from first conversation through handover and support.</p>
+          <a class="link-arrow" href="#contact">Work with us<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
       </div>
       <div class="marquee" aria-hidden="true">
         <div class="marquee__track">
-          <span>Web Development</span><i>◆</i><span>Custom Software</span><i>◆</i><span>AI Applications</span><i>◆</i><span>IT Consulting</span><i>◆</i><span>Training</span><i>◆</i>
-          <span>Web Development</span><i>◆</i><span>Custom Software</span><i>◆</i><span>AI Applications</span><i>◆</i><span>IT Consulting</span><i>◆</i><span>Training</span><i>◆</i>
+          <span>Agentic AI &amp; Automation</span><i>◆</i><span>Custom Software &amp; Institutional Systems</span><i>◆</i><span>Systems Integration</span><i>◆</i><span>AI Advisory &amp; Training</span><i>◆</i>
+          <span>Agentic AI &amp; Automation</span><i>◆</i><span>Custom Software &amp; Institutional Systems</span><i>◆</i><span>Systems Integration</span><i>◆</i><span>AI Advisory &amp; Training</span><i>◆</i>
         </div>
       </div>
     </section>
@@ -154,66 +158,102 @@
     <section class="services section" id="services">
       <div class="section__head reveal">
         <span class="section__kicker">02 — Services</span>
-        <h2 class="section__title">End-to-end capability,<br>all under one roof.</h2>
+        <h2 class="section__title">What we build.</h2>
       </div>
       <div class="services__grid">
         <article class="card reveal">
           <span class="card__num">01</span>
-          <span class="card__glyph">&lt;&nbsp;/&nbsp;&gt;</span>
-          <h3>Web Design &amp; Development</h3>
-          <p>Professional, responsive websites and web applications for businesses, schools, and organisations seeking a strong and credible online presence.</p>
+          <span class="card__glyph" aria-hidden="true">[&nbsp;AI&nbsp;]</span>
+          <h3>Agentic AI &amp; Workflow Automation</h3>
+          <p>Multi-step AI agents for document triage, compliance and reporting dossiers (KYC/AML, export traceability, donor M&amp;E), and WhatsApp or SMS operations — built with human-in-the-loop approvals, audit logs, and bounded permissions.</p>
           <span class="card__line" aria-hidden="true"></span>
         </article>
         <article class="card reveal d1">
           <span class="card__num">02</span>
-          <span class="card__glyph">{&nbsp;&nbsp;}</span>
-          <h3>Software Development</h3>
-          <p>Custom-built software tailored to your operations — management systems, automation tools, and bespoke desktop or web applications.</p>
+          <span class="card__glyph" aria-hidden="true">{&nbsp;&nbsp;}</span>
+          <h3>Custom Software &amp; Institutional Systems</h3>
+          <p>Operational platforms built to specification — Student Information Systems, Moodle LMS deployments, internal portals, and custom web or mobile apps, delivered faster through AI-augmented engineering and without expatriate consulting overhead.</p>
           <span class="card__line" aria-hidden="true"></span>
         </article>
         <article class="card reveal d2">
           <span class="card__num">03</span>
-          <span class="card__glyph">[&nbsp;AI&nbsp;]</span>
-          <h3>AI Application Development</h3>
-          <p>Artificial intelligence woven into business workflows — smart automation, data analytics dashboards, and AI-powered tools suited to the PNG and Pacific market.</p>
+          <span class="card__glyph" aria-hidden="true">&lt;&nbsp;⇄&nbsp;&gt;</span>
+          <h3>Systems Integration &amp; Local Connectors</h3>
+          <p>Connecting legacy databases and global platforms to PNG infrastructure — payment rails (Kina/Pei Beta, BSP), accounting and statutory workflows (Xero, IRC, superannuation), and SevisPNG/LORA digital identity readiness.</p>
           <span class="card__line" aria-hidden="true"></span>
         </article>
         <article class="card reveal d3">
           <span class="card__num">04</span>
-          <span class="card__glyph">[&nbsp;@&nbsp;]</span>
-          <h3>IT Consulting &amp; Training</h3>
-          <p>Strategic ICT advisory and hands-on training programmes that equip staff, students, and organisations to confidently adopt technology.</p>
+          <span class="card__glyph" aria-hidden="true">[&nbsp;@&nbsp;]</span>
+          <h3>Applied AI Advisory, Governance &amp; Training</h3>
+          <p>Practical readiness audits, safe AI usage policies aligned with PNG's Revised National AI Policy (Nov 2026), and hands-on workshops for technical and non-technical teams across PNG and the Pacific.</p>
           <span class="card__line" aria-hidden="true"></span>
         </article>
+      </div>
+    </section>
+
+    <!-- ======= WORK ======= -->
+    <section class="work section" id="work">
+      <div class="section__head reveal">
+        <span class="section__kicker">03 — Leadership &amp; Selected Work</span>
+        <h2 class="section__title">Who builds it,<br>and what we've built.</h2>
+      </div>
+      <div class="work__grid">
+        <div class="work__lead reveal">
+          <span class="work__label">Founder &amp; Principal Engineer</span>
+          <h3 class="work__name">Neo Malesa</h3>
+          <ul class="work__creds">
+            <li>Team Leader, Online Services — University of Papua New Guinea</li>
+            <li>MSc, ICT Convergence — Handong Global University</li>
+            <li>BSc, Mathematics, Statistics &amp; Computer Science — UPNG</li>
+            <li>Winner, Grand Pacific Prize — Pacific Dataviz Challenge 2026</li>
+          </ul>
+          <a class="link-arrow" href="https://neomalesa.com/" target="_blank" rel="noopener noreferrer">neomalesa.com<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+        <div class="work__list">
+          <span class="work__label">Selected systems &amp; active work</span>
+          <article class="work__item reveal d1">
+            <h3>Klower's Axiological Institute <span class="work__tag">In build · 2026</span></h3>
+            <p>Moodle LMS and Student Information System, built as one platform.</p>
+          </article>
+          <article class="work__item reveal d2">
+            <h3>University of Papua New Guinea</h3>
+            <p>In-house enterprise web and software engineering leadership — Django, Wagtail, and student information systems.</p>
+          </article>
+          <article class="work__item reveal d3">
+            <h3>Public AI &amp; Data Engineering</h3>
+            <p>Grand Pacific Prize interactive climate data story, <cite>The Ocean Knows First</cite>, and open-source AI and agentic developer tooling on <a href="https://github.com/n30dyn4m1c" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- ======= WHY ======= -->
     <section class="why section" id="why">
       <div class="section__head reveal">
-        <span class="section__kicker">03 — Why Abide Tech</span>
-        <h2 class="section__title">International standard.<br><em>Genuinely local.</em></h2>
+        <span class="section__kicker">04 — Why Abide Tech</span>
+        <h2 class="section__title">Built for how PNG<br><em>actually runs.</em></h2>
       </div>
       <div class="why__grid">
         <div class="why__item reveal">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.1-7-11a7 7 0 1 1 14 0c0 5.9-7 11-7 11z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-          <h3>Locally grounded</h3>
-          <p>Based at the University of Papua New Guinea, with strong ties to the academic and business community.</p>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.5 16a5 5 0 0 1 7 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/></svg>
+          <h3>Built for low bandwidth &amp; outages</h3>
+          <p>WhatsApp, SMS, and lightweight web interfaces that stay usable with 22%–27% active internet penetration and unreliable grid power.</p>
         </div>
         <div class="why__item reveal d1">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l8-4 8 4-8 4-8-4zM4 12l8 4 8-4M4 17l8 4 8-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
-          <h3>End-to-end capability</h3>
-          <p>From web and software development through to AI integration and training — one team, one roof.</p>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Bounded, auditable AI</h3>
+          <p>Deterministic guardrails, strict permission boundaries, and human review — aligned with DICT's Revised National AI Policy (Nov 2026).</p>
         </div>
         <div class="why__item reveal d2">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
-          <h3>Future-focused</h3>
-          <p>We proactively incorporate emerging technologies so our clients stay ahead of the curve.</p>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9.5 7.5v9M9.5 12l4.5-4.5M11 11l3.5 5.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h3>Cost-predictable in Kina</h3>
+          <p>Hybrid routing with efficient open-weight models and caching to avoid runaway USD API bills, plus fixed-scope discovery before any build.</p>
         </div>
         <div class="why__item reveal d3">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7v10M9.5 9.5c0-1 1-1.8 2.5-1.8s2.5.8 2.5 1.8-1 1.6-2.5 2-2.5 1-2.5 2 1 1.8 2.5 1.8 2.5-.8 2.5-1.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-          <h3>Affordable by design</h3>
-          <p>Pricing structures built for SMEs and institutions operating within PNG's economic environment.</p>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.1-7-11a7 7 0 1 1 14 0c0 5.9-7 11-7 11z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          <h3>Locally accountable</h3>
+          <p>Based in Port Moresby (IPA Reg. 6-145303524 · IRC TIN 500807908), with principal-level engineering directly — no offshore handoffs.</p>
         </div>
       </div>
     </section>
@@ -221,51 +261,96 @@
     <!-- ======= CLIENTS ======= -->
     <section class="clients section" id="clients">
       <div class="section__head reveal">
-        <span class="section__kicker">04 — Who We Serve</span>
+        <span class="section__kicker">05 — Who We Serve</span>
         <h2 class="section__title">Built for the people<br>building PNG.</h2>
       </div>
       <div class="clients__rows">
         <article class="client reveal">
           <span class="client__index">/ 01</span>
-          <h3>SMEs &amp; Local Business</h3>
-          <p>Websites, custom software, and digital tools that sharpen efficiency and market competitiveness.</p>
+          <h3>SMEs &amp; Local Enterprises</h3>
+          <p>Automated invoicing, tax, and payment workflows, WhatsApp operations agents, and lean internal systems without enterprise ERP bloat.</p>
         </article>
         <article class="client reveal d1">
           <span class="client__index">/ 02</span>
-          <h3>Schools &amp; Universities</h3>
-          <p>Technology platforms, AI-enhanced learning tools, staff training, and ICT strategic support.</p>
+          <h3>Schools, Universities &amp; TVET</h3>
+          <p>Unified LMS and Student Information Systems, distance-learning (FODE) support, reporting automation, and staff AI training.</p>
         </article>
         <article class="client reveal d2">
           <span class="client__index">/ 03</span>
-          <h3>NGOs &amp; Community Groups</h3>
-          <p>Affordable, practical technology solutions for organisations serving communities across PNG.</p>
+          <h3>NGOs &amp; Development Partners</h3>
+          <p>Low-bandwidth field data capture, Tok Pisin/English community interfaces, and automated donor M&amp;E reporting.</p>
+        </article>
+        <article class="client reveal d3">
+          <span class="client__index">/ 04</span>
+          <h3>Regulated &amp; Government-Adjacent Institutions</h3>
+          <p>Bounded AI pilots, legacy system modernisation, compliance dossier automation (DNFBPs, exporters), and SevisPNG/DPI integration readiness.</p>
         </article>
       </div>
     </section>
 
     <!-- ======= CONTACT ======= -->
     <section class="contact section" id="contact">
+      <div class="section__head reveal">
+        <span class="section__kicker">06 — Contact</span>
+        <h2 class="section__title">How we engage.</h2>
+      </div>
+      <ol class="engage reveal" aria-label="How we engage">
+        <li class="engage__step"><span class="engage__num">1</span><div><h3>Write</h3><p>Send a short note on the problem.</p></div></li>
+        <li class="engage__step"><span class="engage__num">2</span><div><h3>Talk</h3><p>We go through scope, constraints, and fit.</p></div></li>
+        <li class="engage__step"><span class="engage__num">3</span><div><h3>Decide</h3><p>A fixed-scope proposal, or a 2-week AI &amp; Systems Discovery Audit.</p></div></li>
+      </ol>
+
       <div class="contact__panel reveal">
         <div class="contact__copy">
-          <span class="section__kicker">05 — Contact</span>
-          <h2 class="contact__title">Let's build what's <em>next</em>.</h2>
-          <p>Tell us about your project — a website, a system, an AI tool, or training for your team. We'll come back to you with a practical plan.</p>
-        </div>
-        <div class="contact__details">
-          <a class="contact__row" href="mailto:abidetechpng@gmail.com">
-            <span class="contact__label">Email</span>
-            <span class="contact__value">abidetechpng@gmail.com</span>
-          </a>
-          <a class="contact__row" href="tel:+67581619221">
-            <span class="contact__label">Phone</span>
-            <span class="contact__value">+675 8161 9221</span>
-          </a>
-          <div class="contact__row">
-            <span class="contact__label">Location</span>
-            <span class="contact__value">Elton Lodge, University of Papua New Guinea,<br>Port Moresby, NCD — serving all of PNG</span>
+          <h3 class="contact__title">Let's build what's <em>next</em>.</h3>
+          <p>WhatsApp is the fastest way to reach us. For longer briefs, use the form — it writes the email for you.</p>
+          <a class="btn btn--primary contact__wa" href="https://wa.me/67581619221?text=Hi%20Abide%20Tech%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">Message on WhatsApp<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <div class="contact__details">
+            <!-- CONTACT EMAIL: single source of truth. main.js reads the address from this link's href. -->
+            <a class="contact__row" id="contactEmail" href="mailto:abidetechpng@gmail.com"><span class="contact__label">Email</span><span class="contact__value">abidetechpng@gmail.com</span></a>
+            <a class="contact__row" href="tel:+67581619221">
+              <span class="contact__label">Phone / WhatsApp</span>
+              <span class="contact__value">+675 8161 9221</span>
+            </a>
+            <div class="contact__row">
+              <span class="contact__label">Location</span>
+              <span class="contact__value">Elton Lodge, University of Papua New Guinea,<br>Port Moresby, NCD — serving all of PNG</span>
+            </div>
           </div>
-          <a class="btn btn--primary contact__btn" href="mailto:abidetechpng@gmail.com?subject=Project%20enquiry%20—%20Abide%20Tech">Send an Enquiry<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
+
+        <form class="brief" id="brief" aria-labelledby="briefTitle" novalidate>
+          <h3 class="brief__title" id="briefTitle">Write a project brief</h3>
+          <div class="brief__field">
+            <label for="briefTopic">Topic</label>
+            <select id="briefTopic" name="topic">
+              <option>Agentic AI / Automation</option>
+              <option>Custom Software / LMS</option>
+              <option>Systems Integration</option>
+              <option>Advisory / Training</option>
+            </select>
+          </div>
+          <div class="brief__pair">
+            <div class="brief__field">
+              <label for="briefName">Name</label>
+              <input id="briefName" name="name" type="text" autocomplete="name">
+            </div>
+            <div class="brief__field">
+              <label for="briefOrg">Organisation</label>
+              <input id="briefOrg" name="organisation" type="text" autocomplete="organization">
+            </div>
+          </div>
+          <div class="brief__field">
+            <label for="briefNote">Short project note</label>
+            <textarea id="briefNote" name="note" rows="4" placeholder="What needs to change, who uses it, and any deadline."></textarea>
+          </div>
+          <div class="brief__actions">
+            <button class="btn btn--ghost" type="submit">Open in email<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button class="btn btn--text" type="button" id="briefCopy">Copy message</button>
+            <span class="brief__status" id="briefStatus" role="status" aria-live="polite"></span>
+          </div>
+          <noscript><p class="brief__note">This form needs JavaScript. You can email or WhatsApp us directly using the details beside it.</p></noscript>
+        </form>
       </div>
     </section>
 
@@ -286,7 +371,9 @@
       <nav class="footer__links" aria-label="Footer">
         <a href="#about">About</a>
         <a href="#services">Services</a>
+        <a href="#work">Work</a>
         <a href="#why">Why Us</a>
+        <a href="#clients">Who We Serve</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
