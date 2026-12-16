@@ -64,13 +64,17 @@
   const emailLink = document.getElementById("contactEmail");
   if (brief && emailLink) {
     // Address comes from the #contactEmail link in index.html (the only place it is set).
-    const EMAIL = emailLink.getAttribute("href").replace(/^mailto:/, "");
+    const EMAIL = (emailLink.getAttribute("href") || "").replace(/^mailto:/, "");
     const status = document.getElementById("briefStatus");
     const copyBtn = document.getElementById("briefCopy");
-    const field = (id) => document.getElementById(id).value.trim();
+    const field = (id) => {
+      const el = document.getElementById(id);
+      return el && typeof el.value === "string" ? el.value.trim() : "";
+    };
     let statusTimer;
 
     const setStatus = (msg) => {
+      if (!status) return;
       status.textContent = msg;
       clearTimeout(statusTimer);
       statusTimer = setTimeout(() => (status.textContent = ""), 2500);
@@ -95,6 +99,7 @@
 
     brief.addEventListener("submit", (e) => {
       e.preventDefault();
+      if (!EMAIL) return;
       const { subject, body } = compose();
       window.location.href = "mailto:" + EMAIL +
         "?subject=" + encodeURIComponent(subject) +
@@ -115,16 +120,19 @@
       return ok;
     };
 
-    copyBtn.addEventListener("click", async () => {
-      const { subject, body } = compose();
-      const text = "To: " + EMAIL + "\nSubject: " + subject + "\n\n" + body;
-      let ok = false;
-      if (navigator.clipboard && window.isSecureContext) {
-        try { await navigator.clipboard.writeText(text); ok = true; } catch (_) { ok = false; }
-      }
-      if (!ok) ok = fallbackCopy(text);
-      setStatus(ok ? "Copied" : "Copy failed. Select the text and copy it yourself.");
-    });
+    if (copyBtn) {
+      copyBtn.addEventListener("click", async () => {
+        if (!EMAIL) return;
+        const { subject, body } = compose();
+        const text = "To: " + EMAIL + "\nSubject: " + subject + "\n\n" + body;
+        let ok = false;
+        if (navigator.clipboard && window.isSecureContext) {
+          try { await navigator.clipboard.writeText(text); ok = true; } catch (_) { ok = false; }
+        }
+        if (!ok) ok = fallbackCopy(text);
+        setStatus(ok ? "Copied" : "Copy failed. Select the text and copy it yourself.");
+      });
+    }
   }
 
   /* ---------- footer year ---------- */
