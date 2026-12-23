@@ -36,4 +36,4 @@ brief composer, so switching to `hello@abidetech.dev` is a single-line edit ther
 
 ## Contact
 
-Abide Tech · abidetechpng@gmail.com · +675 8161 9221 · Port Moresby, NCD, PNG
+Abide Tech · neo@abidetech.dev · +675 8161 9221 · Port Moresby, NCD, PNG
