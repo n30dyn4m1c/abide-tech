@@ -1,22 +1,20 @@
 # Abide Tech website
 
-Website for Abide Tech (https://abidetech.dev/), a software and systems
-engineering practice in Port Moresby, Papua New Guinea. Abide Tech builds AI
-workflows, custom software, and systems integrations, and runs AI advisory and
-training for PNG organisations.
+Company website for Abide Tech (https://abidetech.dev/). Abide Tech designs
+enterprise data systems for universities, colleges and training institutions
+across Papua New Guinea and the Pacific.
 
 ## Stack
 
 Static site. No build step and no dependencies.
 
-- `index.html`: single-page site (hero, stats, about, services, work, why us, who we serve, contact)
-- `css/style.css`: dark neon-wireframe design system
-- `js/main.js`: canvas visuals (rotating 4D hypercube, drifting data field), scroll reveals, nav, project brief composer
-- `assets/logo.svg`: vector brand mark (glowing hexagon-cube)
+- `index.html`: single page (hero, what we do, who we serve, data security and sovereignty, leadership, contact)
+- `css/style.css`: all styling, with the brand colours at the top
+- `js/main.js`: mobile menu and footer year
+- `assets/`: brand mark, favicon and link preview image
+- `CNAME`: custom domain
 
 ## Run locally
-
-Open `index.html` in a browser, or serve the folder:
 
 ```bash
 python3 -m http.server 8000
@@ -25,14 +23,14 @@ python3 -m http.server 8000
 
 ## Deploy
 
-Works as-is on GitHub Pages, Netlify, Cloudflare Pages, or any static host.
-For GitHub Pages: Settings → Pages → deploy from the default branch, root folder.
+Works as-is on any static host. For GitHub Pages: Settings → Pages → deploy
+from the default branch, root folder.
 
-## Contact email
+## Contact details
 
-The site's contact address lives in one place: the `#contactEmail` link in
-`index.html` (one line). `js/main.js` reads the address from that link for the
-brief composer, so switching to `hello@abidetech.dev` is a single-line edit there.
+The email address appears in two links in the contact section of `index.html`:
+the request button and the contact list. The WhatsApp and phone numbers are in
+the same section. The IPA and TIN numbers appear in the footer.
 
 ## Contact
 

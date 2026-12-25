@@ -3,245 +3,225 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Abide Tech | Websites, Android Apps, Data &amp; Custom Software — Port Moresby, PNG</title>
-  <meta name="description" content="Abide Tech builds websites and web apps, Android apps, data analysis and visualization, and custom software in Port Moresby, Papua New Guinea.">
+  <title>Abide Tech | Enterprise Data Systems for Higher Education in Papua New Guinea and the Pacific</title>
+  <meta name="description" content="Abide Tech designs enterprise data systems for universities, colleges and training institutions across Papua New Guinea and the Pacific.">
   <link rel="canonical" href="https://abidetech.dev/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://abidetech.dev/">
   <meta property="og:site_name" content="Abide Tech">
-  <meta property="og:title" content="Abide Tech | Websites, Android Apps, Data &amp; Custom Software">
-  <meta property="og:description" content="Websites &amp; web apps, Android apps, data analysis &amp; visualization, and custom software — built in Port Moresby, Papua New Guinea.">
-  <meta name="twitter:card" content="summary">
-  <meta name="theme-color" content="#040d1a">
+  <meta property="og:title" content="Abide Tech | Enterprise Data Systems for Higher Education">
+  <meta property="og:description" content="Data is a precious resource. We help institutions across Papua New Guinea and the Pacific realise its full value.">
+  <meta property="og:image" content="https://abidetech.dev/assets/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Abide Tech: enterprise data systems for higher education">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0b2239">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
-  <!-- Scroll reveals only hide content once JS is confirmed running. -->
-  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
 
-  <!-- Brand mark sprite (inlined for universal <use> support) -->
+  <!-- Brand mark, reused in the header and footer -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <defs>
-      <linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#e8fbff"/>
-        <stop offset=".45" stop-color="#7fd8ff"/>
-        <stop offset="1" stop-color="#2e7fff"/>
-      </linearGradient>
-      <linearGradient id="lgB" x1="1" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#9fe6ff"/>
-        <stop offset="1" stop-color="#3b8cff"/>
-      </linearGradient>
-      <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
-        <feGaussianBlur stdDeviation="2.2" result="b"/>
-        <feMerge>
-          <feMergeNode in="b"/>
-          <feMergeNode in="SourceGraphic"/>
-        </feMerge>
-      </filter>
-      <symbol id="mark" viewBox="0 0 100 100">
-        <g filter="url(#glow)" fill="none" stroke-linejoin="round" stroke-linecap="round">
-          <path stroke="url(#lgA)" stroke-width="2.6" d="M50 5 L89 27.5 L89 72.5 L50 95 L11 72.5 L11 27.5 Z"/>
-          <g stroke="url(#lgB)" stroke-width="1.4" opacity=".85">
-            <path d="M50 5 L24.5 40.5 M50 5 L75.5 40.5"/>
-            <path d="M89 27.5 L75.5 40.5 M89 72.5 L75.5 69.5"/>
-            <path d="M11 27.5 L24.5 40.5 M11 72.5 L24.5 69.5"/>
-            <path d="M50 95 L24.5 69.5 M50 95 L75.5 69.5"/>
-            <path d="M89 27.5 L50 25 M11 27.5 L50 25"/>
-            <path d="M89 72.5 L50 85 M11 72.5 L50 85"/>
-          </g>
-          <path stroke="url(#lgA)" stroke-width="2.2" d="M50 25 L75.5 40.5 L50 55 L24.5 40.5 Z"/>
-          <path stroke="url(#lgA)" stroke-width="2.2" d="M75.5 40.5 L75.5 69.5 L50 85 L24.5 69.5 L24.5 40.5 M50 55 L50 85"/>
-          <g stroke="url(#lgB)" stroke-width="1.5" opacity=".95">
-            <path d="M30 48 L44 56 L44 70 L30 62 Z"/>
-            <path d="M34 52.5 L40 56 L40 64 L34 60.5"/>
-          </g>
-          <g stroke="url(#lgB)" stroke-width="1.5" opacity=".95">
-            <path d="M70 48 L56 56 L56 70 L70 62 Z"/>
-            <path d="M66 52.5 L60 56 L60 64 L66 60.5"/>
-          </g>
-          <g stroke="url(#lgB)" stroke-width="1.5" opacity=".95">
-            <path d="M50 30 L62 37 L50 44 L38 37 Z"/>
-            <path d="M50 34 L56 37.5 L50 41 L44 37.5"/>
-          </g>
-        </g>
-      </symbol>
-    </defs>
+    <symbol id="mark" viewBox="0 0 100 100">
+      <g fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round">
+        <path d="M50 6 L88 28 L88 72 L50 94 L12 72 L12 28 Z"/>
+        <path d="M50 28 L69 39 L69 61 L50 72 L31 61 L31 39 Z M31 39 L50 50 L69 39 M50 50 L50 72"/>
+      </g>
+    </symbol>
   </svg>
 
-  <div class="grain" aria-hidden="true"></div>
-  <div class="cursor-glow" aria-hidden="true"></div>
-
-  <!-- ======= NAV ======= -->
   <header class="nav" id="nav">
-    <a class="nav__brand" href="#top" aria-label="Abide Tech home">
-      <svg class="nav__mark" viewBox="0 0 100 100" aria-hidden="true">
-        <use href="#mark"></use>
-      </svg>
-      <span class="nav__name">ABIDE<b>TECH</b></span>
-    </a>
-    <nav class="nav__links" id="navLinks" aria-label="Primary">
-      <a href="#services">Services</a>
-      <a href="#work">Work</a>
-      <a href="#contact" class="nav__cta">Contact</a>
-    </nav>
-    <button class="nav__burger" id="burger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span><span></span>
-    </button>
+    <div class="wrap nav__inner">
+      <a class="brand" href="#top" aria-label="Abide Tech home">
+        <svg class="brand__mark" aria-hidden="true"><use href="#mark"></use></svg>
+        <span class="brand__name">Abide Tech</span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#services">What we do</a>
+        <a href="#sectors">Who we serve</a>
+        <a href="#work">Leadership</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    </div>
   </header>
 
   <main id="top">
 
-    <!-- ======= HERO (no reveal: visible on first paint) ======= -->
+    <!-- ======= HERO ======= -->
     <section class="hero">
-      <canvas id="field" class="hero__field" aria-hidden="true"></canvas>
-      <div class="hero__inner">
-        <div class="hero__copy">
-          <p class="hero__eyebrow"><span class="tick"></span>Port Moresby · Papua New Guinea</p>
-          <h1 class="hero__title">Practical <em>software &amp; data</em> built in Papua New Guinea.</h1>
-          <p class="hero__sub">Abide Tech builds <strong>Websites &amp; Web Apps</strong>, <strong>Android Apps</strong>, <strong>Data Analysis &amp; Visualization</strong>, and <strong>Custom Software</strong> for organisations in Port Moresby and across PNG.</p>
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="https://wa.me/67581619221?text=Hi%20Abide%20Tech%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">WhatsApp +675 8161 9221<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-            <a class="btn btn--ghost" href="#contactEmail">Email Us</a>
+      <div class="wrap hero__grid">
+        <div>
+          <h1>Data is a precious resource. We help institutions realise its full value.</h1>
+          <p class="hero__sub">Abide Tech designs enterprise data systems for universities, colleges and training institutions across Papua New Guinea and the Pacific, replacing manual processes with information that leaders can trust.</p>
+          <div class="actions">
+            <a class="btn btn--light" href="#contact">Request an initial assessment</a>
+            <a class="btn btn--outline" href="#services">What we do</a>
           </div>
-          <p class="section__intro footer__reg">IPA Reg. 6-145303524 · IRC TIN 500807908</p>
         </div>
-        <div class="hero__visual" aria-hidden="true">
-          <canvas id="tesseract" width="560" height="560"></canvas>
-          <div class="hero__halo"></div>
-        </div>
-      </div>
-      <a class="hero__scroll" href="#services" aria-label="Scroll to services">
-        <span class="hero__scroll-line"></span>
-      </a>
-    </section>
-
-    <!-- ======= SERVICES ======= -->
-    <section class="services section" id="services">
-      <div class="section__head reveal">
-        <span class="section__kicker">01 — Services</span>
-        <h2 class="section__title">What we build.</h2>
-      </div>
-      <div class="services__grid">
-        <article class="card reveal">
-          <span class="card__num">01</span>
-          <span class="card__glyph" aria-hidden="true">&lt;&nbsp;/&nbsp;&gt;</span>
-          <h3>Websites &amp; Web Apps</h3>
-          <p>Fast, mobile-ready websites and web applications built for PNG connections — from public institutional sites to staff-editable portals and online tools.</p>
-          <span class="card__line" aria-hidden="true"></span>
-        </article>
-        <article class="card reveal d1">
-          <span class="card__num">02</span>
-          <span class="card__glyph" aria-hidden="true">[&nbsp;APP&nbsp;]</span>
-          <h3>Android Apps</h3>
-          <p>Practical Android applications built for everyday phones and patchy mobile coverage, including offline-capable field and utility apps.</p>
-          <span class="card__line" aria-hidden="true"></span>
-        </article>
-        <article class="card reveal d2">
-          <span class="card__num">03</span>
-          <span class="card__glyph" aria-hidden="true">[&nbsp;DATA&nbsp;]</span>
-          <h3>Data Analysis &amp; Visualization</h3>
-          <p>Data cleaning, statistical analysis, dashboards, and interactive data stories that turn institutional and public datasets into clear decisions.</p>
-          <span class="card__line" aria-hidden="true"></span>
-        </article>
-        <article class="card reveal d3">
-          <span class="card__num">04</span>
-          <span class="card__glyph" aria-hidden="true">{&nbsp;&nbsp;}</span>
-          <h3>Custom Software</h3>
-          <p>Operational software fitted to how your organisation works — student information systems, learning platforms, internal databases, and workflow tools.</p>
-          <span class="card__line" aria-hidden="true"></span>
-        </article>
+        <dl class="facts">
+          <div><dt>Specialisation</dt><dd>Higher education data systems</dd></div>
+          <div><dt>Region</dt><dd>Papua New Guinea and the Pacific</dd></div>
+          <div><dt>Founder’s recognition</dt><dd>Grand Pacific Prize 2026, Pacific Community (SPC) Dataviz Challenge</dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- ======= WORK ======= -->
-    <section class="work section" id="work">
-      <div class="section__head reveal">
-        <span class="section__kicker">02 — Leadership &amp; Selected Work</span>
-        <h2 class="section__title">Who builds the software.</h2>
-      </div>
-      <div class="work__grid">
-        <div class="work__lead reveal">
-          <span class="work__label">Founder</span>
-          <h3 class="work__name">Neo Malesa</h3>
-          <p class="work__role">Principal Engineer at Abide Tech and Team Leader, Online Services at the University of Papua New Guinea.</p>
-          <ul class="work__creds">
-            <li>MSc in ICT Convergence (Handong Global University)</li>
-            <li>BSc in Mathematics, Statistics and Computer Science (UPNG)</li>
-            <li>2026 Grand Pacific Prize winner, Pacific Dataviz Challenge</li>
+    <!-- ======= WHAT WE DO ======= -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="head">
+          <h2>Start with the problem you need solved</h2>
+          <p>No two institutions have the same data needs. We work case by case, from a single solution for one pressing problem to a connected system for the whole institution.</p>
+          <p>We begin with systems analysis. We map how the work is done, identify the bottlenecks and streamline the process before we automate it. Each engagement has an agreed scope, documented deliverables and a formal handover.</p>
+        </div>
+        <ul class="cols routes">
+          <li>
+            <h3>Targeted solutions</h3>
+            <p>A focused system for the process causing the most difficulty. It can stand alone or connect to other systems later.</p>
+          </li>
+          <li>
+            <h3>Foundations for new institutions</h3>
+            <p>Records, processes and reporting set up properly from the first intake.</p>
+          </li>
+          <li>
+            <h3>Modernisation for established institutions</h3>
+            <p>Paper archives, spreadsheets and ageing databases digitised, validated and brought into one reliable system.</p>
+          </li>
+        </ul>
+        <div class="delivery">
+          <h3>Enterprise data capabilities</h3>
+          <ul class="cols">
+            <li><h4>Systems analysis</h4></li>
+            <li><h4>Data management</h4></li>
+            <li><h4>Systems integration</h4></li>
+            <li><h4>Process automation</h4></li>
+            <li><h4>Mobile-first access</h4></li>
+            <li><h4>Business intelligence</h4></li>
+            <li><h4>Data governance and security</h4></li>
+            <li><h4>Cloud and backup</h4></li>
+            <li><h4>Training and adoption</h4></li>
           </ul>
-          <a class="link-arrow" href="https://neomalesa.com/" target="_blank" rel="noopener noreferrer">neomalesa.com<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
-        <div class="work__list">
-          <span class="work__label">Selected work</span>
-          <article class="work__item reveal d1">
-            <h3>Klower's Axiological Institute <span class="work__tag">In build, 2026</span></h3>
-            <p>Moodle learning platform and Student Information System combined into one codebase.</p>
-          </article>
-          <article class="work__item reveal d1">
-            <h3>University of Papua New Guinea</h3>
-            <p>In-house web and enterprise software development (Django, Wagtail, student database administration).</p>
-          </article>
-          <article class="work__item reveal d1">
-            <h3>Open-Source Data &amp; Software Work</h3>
-            <p>Public climate data storytelling (<cite>The Ocean Knows First</cite>, Grand Pacific Prize 2026) and open-source web and Android tools on <a href="https://github.com/n30dyn4m1c" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
-          </article>
+        <div class="panel">
+          <h3>The foundation for AI</h3>
+          <div>
+            <p><strong>AI systems need real data in context.</strong> Without it, they cannot give reliable answers about your institution.</p>
+            <p>We put accurate, structured and well-governed records in place first, so any AI you adopt works from facts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= WHO WE SERVE & DATA SECURITY ======= -->
+    <section class="section section--soft" id="sectors">
+      <div class="wrap">
+        <div class="head">
+          <h2>Focused on higher education</h2>
+          <p>Paper-based processes, manual approvals and fragmented student records slow down admissions, delay results and make reporting difficult. We solve the most pressing problem first, whether that is one process or the full student records system.</p>
+        </div>
+        <ul class="cols">
+          <li>
+            <h3>Universities &amp; Postgraduate Schools</h3>
+            <p>Data systems for academic, administrative and postgraduate operations.</p>
+          </li>
+          <li>
+            <h3>Colleges &amp; Training Centres</h3>
+            <p>Data systems for public and private providers, matched to the scale of each institution.</p>
+          </li>
+          <li>
+            <h3>K–12 Schools</h3>
+            <p>Reliable records and reporting, scaled to the needs of the school.</p>
+          </li>
+        </ul>
+        <p class="note">We also accept engagements in other sectors where reliable data is critical to operations.</p>
+        <div class="delivery">
+          <h3>Data security and sovereignty</h3>
+          <ul class="cols">
+            <li>
+              <h4>Ownership and sovereignty</h4>
+              <p>Your institution owns its database outright and decides where its data is held. Our software is provided under licence.</p>
+            </li>
+            <li>
+              <h4>Security and confidentiality</h4>
+              <p>Institutional and personal records are treated as confidential, with access limited to authorised users.</p>
+            </li>
+            <li>
+              <h4>Backup and continuity</h4>
+              <p>Audit trails, backups and recovery are designed into every system from the start, in the cloud or on your premises.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= LEADERSHIP & EXPERIENCE ======= -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="head">
+          <h2>Leadership and institutional experience</h2>
+          <p>Abide Tech combines international postgraduate training with direct experience of how universities in the region operate.</p>
+        </div>
+        <div class="work">
+          <div>
+            <h3 class="work__name">Neo Malesa</h3>
+            <p class="work__role">Founder and Principal Engineer, Abide Tech<br>Team Leader, Online Services, University of Papua New Guinea</p>
+            <ul class="creds">
+              <li>MSc in ICT Convergence, Handong Global University, South Korea</li>
+              <li>BSc in Mathematics, Statistics and Computer Science, University of Papua New Guinea</li>
+              <li>Grand Pacific Prize 2026, Pacific Dataviz Challenge, organised by the Pacific Community (SPC)</li>
+            </ul>
+          </div>
+          <div class="projects">
+            <article>
+              <p class="projects__type">Client engagement · In development, 2026</p>
+              <h3>Klower’s Axiological Institute</h3>
+              <p>Learning and student information systems for a new higher education institution.</p>
+            </article>
+            <article>
+              <p class="projects__type">Founder’s university role</p>
+              <h3>University of Papua New Guinea</h3>
+              <p>More than a decade in the University’s Online Services, including student database administration.</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ======= CONTACT ======= -->
-    <section class="contact section" id="contact">
-      <div class="section__head reveal">
-        <span class="section__kicker">03 — Direct Contact</span>
-        <h2 class="section__title">Get in touch.</h2>
-      </div>
-      <div class="contact__panel reveal">
-        <div class="contact__copy">
-          <p class="work__role">Tell us what you need built — a website, Android app, data project, or custom system. You speak directly with the engineer writing the code.</p>
-          <a class="btn btn--primary contact__wa" href="https://wa.me/67581619221?text=Hi%20Abide%20Tech%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">Message on WhatsApp<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-        <div class="contact__details">
-          <!-- CONTACT EMAIL: the only place the address is set. main.js reads it from this link's href. -->
-          <a class="contact__row" id="contactEmail" href="mailto:neo@abidetech.dev"><span class="contact__label">Email</span><span class="contact__value">neo@abidetech.dev</span></a>
-          <a class="contact__row" href="tel:+67581619221">
-            <span class="contact__label">Phone / WhatsApp</span>
-            <span class="contact__value">+675 8161 9221</span>
-          </a>
-          <div class="contact__row">
-            <span class="contact__label">Location</span>
-            <span class="contact__value">Elton Lodge, University of Papua New Guinea,<br>Port Moresby, NCD</span>
+    <section class="section section--navy" id="contact">
+      <div class="wrap contact">
+        <div>
+          <h2>Request an initial assessment</h2>
+          <p>Tell us about the problem you need solved, whether it is one process or an entire records system. We will review how the work is done today, identify the main bottlenecks and recommend where to begin.</p>
+          <p>The initial assessment is confidential, led by our Principal Engineer and provided at no cost.</p>
+          <div class="actions">
+            <a class="btn btn--light" href="mailto:neo@abidetech.dev?subject=Request%20for%20an%20initial%20assessment">Email your request</a>
           </div>
         </div>
+        <dl class="facts">
+          <div><dt>Email</dt><dd><a id="contactEmail" href="mailto:neo@abidetech.dev">neo@abidetech.dev</a></dd></div>
+          <div><dt>Telephone</dt><dd><a href="tel:+67581619221">+675 8161 9221</a></dd></div>
+          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/67581619221?text=Hello%20Abide%20Tech%2C%20we%20would%20like%20to%20request%20an%20initial%20assessment." target="_blank" rel="noopener noreferrer">Send a message</a></dd></div>
+          <div><dt>Office</dt><dd>Port Moresby, Papua New Guinea</dd></div>
+        </dl>
       </div>
     </section>
 
   </main>
 
-  <!-- ======= FOOTER ======= -->
   <footer class="footer">
-    <div class="footer__top">
-      <div class="footer__brand">
-        <svg class="footer__mark" viewBox="0 0 100 100" aria-hidden="true">
-          <use href="#mark"></use>
-        </svg>
-        <div>
-          <span class="footer__name">ABIDE<b>TECH</b></span>
-          <span class="footer__tag">Port Moresby, PNG</span>
-        </div>
-      </div>
-      <nav class="footer__links" aria-label="Footer">
-        <a href="#services">Services</a>
-        <a href="#work">Work</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-    <div class="footer__bottom">
-      <p>© <span id="year">2026</span> Abide Tech · Port Moresby, Papua New Guinea</p>
-      <p class="footer__reg">IPA Reg. 6-145303524 · IRC TIN 500807908</p>
+    <div class="wrap footer__inner">
+      <a class="brand" href="#top" aria-label="Abide Tech, back to top">
+        <svg class="brand__mark" aria-hidden="true"><use href="#mark"></use></svg>
+        <span class="brand__name">Abide Tech</span>
+      </a>
+      <p>© <span id="year">2026</span> Abide Tech, Port Moresby, Papua New Guinea<br>IPA Reg. 6-145303524 · IRC TIN 500807908</p>
     </div>
   </footer>
 
