@@ -1,6 +1,6 @@
 # Abide Tech website
 
-Company website for Abide Tech (https://abidetech.dev/). Abide Tech designs
+Company website for Abide Tech (https://abidetechpacific.com/). Abide Tech designs
 enterprise data systems for universities, colleges and training institutions
 across Papua New Guinea and the Pacific.
 
@@ -34,4 +34,4 @@ the same section. The IPA and TIN numbers appear in the footer.
 
 ## Contact
 
-Abide Tech · neo@abidetech.dev · +675 8161 9221 · Port Moresby, NCD, PNG
+Abide Tech · info@abidetechpacific.com · +675 8161 9221 · Port Moresby, NCD, PNG
