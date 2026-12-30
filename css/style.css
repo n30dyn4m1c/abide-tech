@@ -97,6 +97,7 @@ h3 { font-size: 1.25rem; }
 .work { display: grid; grid-template-columns: 1fr 1.2fr; gap: clamp(2.5rem, 6vw, 5rem); }
 .work__name { font-size: 1.6rem; }
 .work__role { margin-top: 0.6rem; font-weight: 500; }
+.work__bio { margin-top: 1.1rem; color: var(--muted); }
 .creds { margin-top: 1.3rem; color: var(--muted); }
 .creds li { padding: 0.7rem 0; border-top: 1px solid var(--line); }
 .projects article { padding: 1.4rem 0; border-top: 1px solid #a9b8c7; }
