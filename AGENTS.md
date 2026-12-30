@@ -65,4 +65,5 @@ Serve the site locally and check in a browser:
 
 ## More
 
+- [docs/DECISIONS.md](docs/DECISIONS.md): what Neo has decided. Read it before starting, and add an entry when Neo makes a decision.
 - [README.md](README.md): file layout, hosting and contact details.
